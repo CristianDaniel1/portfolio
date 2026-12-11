@@ -4,7 +4,7 @@ Bem-vindo(a) ao meu portfólio! Este repositório apresenta a minha experiência
 
 🔗 **Acesse:** [portfolio-cristiandev.vercel.app](https://portfolio-cristiandev.vercel.app/)
 
-## Tecnologias Utilizadas no Portfólio
+## Tecnologias
 
 O site foi desenvolvido com **tecnologias vanilla**, e o motivo é simples: nem tudo precisa ser feito com framework, e pretendo manter o portfólio com vanilla puro. O **Vite** é usado apenas como ferramenta de desenvolvimento e build. Além disso, foi feito com foco em performance, responsividade e acessibilidade.
 
@@ -12,7 +12,6 @@ O site foi desenvolvido com **tecnologias vanilla**, e o motivo é simples: nem 
 - **CSS** (dividido em arquivos por base, componentes, layout e seções)
 - **JavaScript** (módulos ES, um por funcionalidade)
 - **Vite**
-- **Fontsource** (fontes Instrument Sans e Hanken Grotesk hospedadas no próprio site)
 
 Recursos do site:
 
@@ -33,7 +32,7 @@ Aqui estão algumas das tecnologias e ferramentas que utilizo, organizadas por c
 | **Mobile**         | React Native                                                                                                             |
 | **Back-End**       | Node.js, NestJS, Express, Spring Boot, Socket.IO                                                                         |
 | **Banco de Dados** | PostgreSQL, MongoDB                                                                                                      |
-| **Testes**         | Playwright, Karma, Jasmine, Jest                                                                                         |
+| **Testes**         | Playwright, Vitest, Karma, Jasmine, Jest                                                                                 |
 | **Infraestrutura** | Docker                                                                                                                   |
 | **Ferramentas**    | Git, GitLab, GitHub, VS Code, Claude                                                                                     |
 
@@ -109,9 +108,3 @@ npm run preview
 - 🌐 [LinkedIn](https://www.linkedin.com/in/cristiandaniel1)
 - 💻 [GitHub](https://github.com/CristianDaniel1)
 - 📧 [Email](mailto:cristiandaniel.1050@gmail.com)
-
----
-
-## Licença
-
-Este projeto está licenciado sob a Licença MIT. Veja o arquivo [LICENSE](LICENSE) para mais detalhes.
