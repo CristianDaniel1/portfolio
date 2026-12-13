@@ -1,24 +1,37 @@
+const ACTIVE_LINE = 0.4;
+
 export const initActiveLink = () => {
-  const links = [...document.querySelectorAll('.navbar-link')];
-  const sections = document.querySelectorAll('main section[id]');
+  const links = [...document.querySelectorAll('.nav-link[href^="#"]')];
+  const sections = links.map(link => document.querySelector(link.hash)).filter(Boolean);
+  if (!sections.length) return;
 
-  if (!links.length || !sections.length) return;
+  let ticking = false;
 
-  const setActive = id => {
+  const update = () => {
+    ticking = false;
+    const atBottom = window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 4;
+    const line = window.innerHeight * ACTIVE_LINE;
+
+    let current = atBottom ? sections.at(-1) : null;
+    if (!current) {
+      for (const section of sections) {
+        if (section.getBoundingClientRect().top <= line) current = section;
+      }
+    }
+
     for (const link of links) {
-      if (link.hash === `#${id}`) link.setAttribute('aria-current', 'true');
-      else link.removeAttribute('aria-current');
+      link.toggleAttribute('aria-current', link.hash === `#${current?.id}`);
     }
   };
 
-  const observer = new IntersectionObserver(
-    entries => {
-      for (const { isIntersecting, target } of entries) {
-        if (isIntersecting) setActive(target.id);
-      }
+  update();
+  window.addEventListener(
+    'scroll',
+    () => {
+      if (ticking) return;
+      ticking = true;
+      requestAnimationFrame(update);
     },
-    { rootMargin: '-40% 0px -55% 0px' },
+    { passive: true },
   );
-
-  sections.forEach(section => observer.observe(section));
 };

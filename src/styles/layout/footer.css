@@ -1,48 +1,40 @@
 .footer {
-  padding-block: 3.4rem;
+  padding: 32px 0;
   border-top: 1px solid var(--line);
+  font-size: 0.9rem;
 }
 
-.footer-container {
+.footer-inner {
   display: flex;
   flex-wrap: wrap;
-  align-items: center;
   justify-content: space-between;
-  gap: 1.6rem 3rem;
-}
-
-.footer-madeby {
-  font-size: 1.5rem;
-  font-weight: 500;
-}
-
-.footer-link,
-.footer-top {
-  color: var(--accent-text);
-  transition: color 0.25s;
-}
-
-.footer-link:hover,
-.footer-top:hover {
-  color: var(--ink);
-}
-
-/* link dentro de uma frase: sublinhado, para não depender só da cor */
-.footer-link {
-  text-decoration: underline;
-  text-underline-offset: 0.3rem;
-}
-
-.footer-top {
-  display: inline-flex;
   align-items: center;
-  gap: 0.8rem;
-  font-size: 1.5rem;
-  font-weight: 600;
+  gap: 8px 16px;
 }
 
-.footer-top .icon {
-  width: 1.8rem;
-  height: 1.8rem;
-  fill: none;
+.footer-link {
+  display: inline-flex;
+  min-height: 40px;
+  align-items: center;
+  gap: 6px;
+  color: var(--ink);
+  transition: color 0.2s;
+}
+
+.footer-link .icon {
+  transition: transform 0.25s var(--ease);
+}
+
+.footer-link:active .icon {
+  transform: translateY(-3px);
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .footer-link:hover {
+    color: var(--accent-text);
+  }
+
+  .footer-link:hover .icon {
+    transform: translateY(-3px);
+  }
 }

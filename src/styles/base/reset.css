@@ -1,20 +1,35 @@
 *,
 *::before,
 *::after {
-  padding: 0;
-  margin: 0;
   box-sizing: border-box;
+  margin: 0;
+  padding: 0;
 }
 
-li {
-  list-style: none;
+html {
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+  -webkit-tap-highlight-color: transparent;
+}
+
+body {
+  min-height: 100vh;
+  -webkit-font-smoothing: antialiased;
 }
 
 img,
-input,
-button,
-textarea {
+svg {
   display: block;
+  max-width: 100%;
+}
+
+img {
+  height: auto;
+}
+
+ul,
+ol {
+  list-style: none;
 }
 
 a {
@@ -22,24 +37,21 @@ a {
   text-decoration: none;
 }
 
-img {
-  max-width: 100%;
-  height: auto;
-}
-
-input,
-button,
-textarea {
-  background: none;
-  border: none;
+button {
   font: inherit;
   color: inherit;
-}
-
-button {
+  background: none;
+  border: 0;
   cursor: pointer;
 }
 
-[hidden] {
-  display: none !important;
+h1,
+h2,
+h3,
+h4 {
+  text-wrap: balance;
+}
+
+p {
+  text-wrap: pretty;
 }

@@ -2,45 +2,111 @@
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  gap: 0.9rem;
-  padding: 1.4rem 2.6rem;
-  font-family: var(--font-body);
-  font-size: 1.6rem;
-  font-weight: 600;
-  line-height: 1.2;
+  gap: 8px;
+  min-height: 46px;
+  padding: 0 20px;
   border: 1px solid transparent;
-  border-radius: 99rem;
+  border-radius: 10px;
+  font-weight: 600;
+  font-size: 0.95rem;
+  white-space: nowrap;
   transition:
-    background-color 0.25s,
-    color 0.25s,
-    border-color 0.25s,
-    transform 0.15s;
+    background-color 0.2s,
+    border-color 0.2s,
+    color 0.2s,
+    transform 0.15s var(--ease);
 }
 
 .btn:active {
-  transform: translateY(1px);
+  transform: scale(0.97);
+}
+
+.btn-sm {
+  min-height: 40px;
+  padding: 0 16px;
+  font-size: 0.9rem;
 }
 
 .btn-primary {
-  background-color: var(--accent);
+  background: var(--accent);
   color: var(--on-accent);
 }
 
-.btn-primary:hover {
-  background-color: var(--accent-hover);
-}
-
-.btn-ghost {
+.btn-secondary {
+  border-color: var(--btn-border);
+  background: var(--surface);
   color: var(--ink);
-  border-color: var(--line-strong);
 }
 
-.btn-ghost:hover {
-  color: var(--accent-text);
-  border-color: var(--accent);
+.btn-icon-move {
+  transition: transform 0.25s var(--ease);
 }
 
-.btn-small {
-  padding: 1rem 1.8rem;
-  font-size: 1.45rem;
+.icon-btn {
+  display: grid;
+  place-items: center;
+  width: 40px;
+  height: 40px;
+  border-radius: 10px;
+  color: var(--ink);
+  transition: background-color 0.2s;
+}
+
+.icon-btn:active {
+  background: var(--bg-muted);
+}
+
+.pause-btn {
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+  width: 40px;
+  height: 40px;
+  border: 1px solid var(--btn-border);
+  border-radius: 50%;
+  background: var(--surface);
+  color: var(--ink);
+  transition: border-color 0.2s;
+}
+
+.pause-btn .icon {
+  width: 14px;
+  height: 14px;
+}
+
+.pause-btn .icon-play,
+.pause-btn[aria-pressed='true'] .icon-pause {
+  display: none;
+}
+
+.pause-btn[aria-pressed='true'] .icon-play {
+  display: block;
+}
+
+.theme-toggle .icon-sun,
+:root[data-theme='dark'] .theme-toggle .icon-moon {
+  display: none;
+}
+
+:root[data-theme='dark'] .theme-toggle .icon-sun {
+  display: block;
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .btn-primary:hover {
+    background: var(--accent-hover);
+  }
+
+  .btn-secondary:hover,
+  .pause-btn:hover {
+    border-color: var(--ink);
+  }
+
+  .btn:hover .btn-icon-move {
+    transform: translateX(3px);
+  }
+
+  .icon-btn:hover {
+    background: var(--bg-muted);
+  }
 }

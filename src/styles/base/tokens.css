@@ -1,36 +1,31 @@
 :root {
   color-scheme: light dark;
 
-  --bg: light-dark(#f4f4f3, #141414);
-  --surface: light-dark(#ffffff, #1d1d1d);
-  --surface-alt: light-dark(#eaeae8, #181818);
-  --ink: light-dark(#1c1b1b, #ededec);
-  --text: light-dark(#4d4b4b, #b4b2b1);
-  --line: light-dark(rgba(28, 27, 27, 0.12), rgba(255, 255, 255, 0.09));
-  --line-strong: light-dark(rgba(28, 27, 27, 0.24), rgba(255, 255, 255, 0.18));
+  --bg: light-dark(#fafaf9, #111113);
+  --bg-muted: light-dark(#f2f1ef, #161618);
+  --surface: light-dark(#ffffff, #1b1b1e);
+  --ink: light-dark(#18181b, #f4f4f5);
+  --text: light-dark(#52525b, #a1a1aa);
+  --subtle: light-dark(#71717a, #8b8b94);
+  --line: light-dark(#e7e5e4, #2a2a2e);
+  --line-strong: light-dark(#d6d3d1, #3a3a3f);
+  --btn-border: light-dark(#a8a29e, #66666e);
 
-  /* vinho (principal) */
-  --accent: light-dark(#8e2b3b, #b03a4f);
-  --accent-hover: light-dark(#74202f, #c4475c);
-  --on-accent: #ffffff;
+  --accent: light-dark(#8e2b3b, #a03449);
+  --accent-hover: light-dark(#74202f, #b8455a);
   --accent-text: light-dark(#8e2b3b, #e8899a);
+  --accent-soft: light-dark(#f6e9eb, #2a1a1e);
+  --on-accent: #ffffff;
 
-  /* dourado (secundária) */
-  --mark: #ffd369;
-  --on-mark: #1c1b1b;
-
-  --chip-bg: light-dark(#ffffff, rgba(255, 255, 255, 0.04));
-  --shadow: light-dark(rgba(28, 27, 27, 0.3), rgba(0, 0, 0, 0.7));
-  --header-bg: light-dark(rgba(244, 244, 243, 0.9), rgba(20, 20, 20, 0.9));
+  --shadow: 0 1px 2px rgba(0, 0, 0, 0.04), 0 12px 32px -12px light-dark(rgba(24, 24, 27, 0.18), rgba(0, 0, 0, 0.6));
+  --shadow-lift: 0 1px 2px rgba(0, 0, 0, 0.05), 0 24px 48px -16px light-dark(rgba(24, 24, 27, 0.3), rgba(0, 0, 0, 0.8));
 
   --font-display: 'Instrument Sans Variable', 'Hanken Grotesk Variable', system-ui, sans-serif;
-  --font-body: 'Hanken Grotesk Variable', 'Inter', system-ui, sans-serif;
+  --font-body: 'Hanken Grotesk Variable', system-ui, sans-serif;
 
-  --radius-s: 0.9rem;
-  --radius-m: 1.6rem;
-  --radius-l: 2.4rem;
-
-  --header-h: 7.2rem;
+  --max: 1160px;
+  --radius: 12px;
+  --header-h: 68px;
   --ease: cubic-bezier(0.2, 0.7, 0.2, 1);
 }
 
@@ -40,10 +35,4 @@
 
 :root[data-theme='dark'] {
   color-scheme: dark;
-}
-
-@media screen and (max-width: 768px) {
-  :root {
-    --header-h: 6.4rem;
-  }
 }

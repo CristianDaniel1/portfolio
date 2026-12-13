@@ -1,4 +1,4 @@
-[![Página inicial do portfólio no modo claro, em desktop](docs/preview.png)](https://portfolio-cristiandev.vercel.app/)
+[![Página inicial do portfólio no modo escuro, em desktop](docs/preview.png)](https://portfolio-cristiandev.vercel.app/)
 
 Bem-vindo(a) ao meu portfólio! Este repositório apresenta a minha experiência, formação, habilidades técnicas e projetos como desenvolvedor Full-Stack.
 
@@ -12,15 +12,6 @@ O site foi desenvolvido com **tecnologias vanilla**, e o motivo é simples: nem 
 - **CSS** (dividido em arquivos por base, componentes, layout e seções)
 - **JavaScript** (módulos ES, um por funcionalidade)
 - **Vite**
-
-Recursos do site:
-
-- Tema claro e escuro, seguindo o sistema ou a escolha do visitante
-- Menu mobile acessível (teclado e leitores de tela)
-- Filtro de projetos
-- Botão para copiar o e-mail
-
----
 
 ## Habilidades Técnicas
 
@@ -43,10 +34,10 @@ Para mais detalhes, acesse meu [portfólio online](https://portfolio-cristiandev
 ## Estrutura do Portfólio
 
 - **Sobre Mim:** quem sou, formação e principais tecnologias.
-- **Tecnologias:** ferramentas que uso, organizadas por categoria.
 - **Experiência:** linha do tempo da minha trajetória profissional, com as tecnologias de cada cargo.
-- **Projetos:** projetos com imagem, tecnologias, filtro por tipo e links para o site e para o código.
-- **Contato:** e-mail e redes sociais.
+- **Projetos:** dois projetos em destaque com galeria de telas e os demais em cards, com links para o site e para o código.
+- **Tecnologias:** ferramentas que uso, organizadas por categoria.
+- **Contato:** e-mail, LinkedIn e GitHub.
 
 ---
 
@@ -70,7 +61,7 @@ Para mais detalhes, acesse meu [portfólio online](https://portfolio-cristiandev
     └── styles/
         ├── main.css       # importa os demais arquivos na ordem certa
         ├── base/          # tokens, reset, estilos globais e animações
-        ├── components/    # botões, chips e seções
+        ├── components/    # botões, chips, janela de navegador e seções
         ├── layout/        # cabeçalho e rodapé
         └── sections/      # um arquivo por seção da página
 ```

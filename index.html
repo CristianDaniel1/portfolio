@@ -4,12 +4,11 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="color-scheme" content="light dark" />
-    <meta name="theme-color" content="#f4f4f3" media="(prefers-color-scheme: light)" />
-    <meta name="theme-color" content="#141414" media="(prefers-color-scheme: dark)" />
-    <meta name="keywords" content="portfolio, desenvolvedor full-stack, angular, react, node.js, typescript, cristian daniel" />
+    <meta name="theme-color" content="#fafaf9" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#111113" media="(prefers-color-scheme: dark)" />
     <meta
       name="description"
-      content="Portfólio de Cristian Daniel, desenvolvedor Full-Stack: experiência, projetos e tecnologias como Angular, React, Node.js, TypeScript e PostgreSQL."
+      content="Cristian Daniel, desenvolvedor Full-Stack em São Paulo. Experiência com Angular, React, Node.js e Spring Boot, e projetos como um jogo multiplayer em tempo real e uma plataforma de estudos."
     />
     <meta property="og:type" content="website" />
     <meta property="og:title" content="Cristian Daniel, desenvolvedor Full-Stack" />
@@ -24,7 +23,7 @@
     <meta property="og:image:alt" content="Página inicial do portfólio de Cristian Daniel, desenvolvedor Full-Stack" />
     <meta name="twitter:card" content="summary_large_image" />
     <link rel="canonical" href="https://portfolio-cristiandev.vercel.app/" />
-    <title>Cristian Daniel - Desenvolvedor Full-Stack</title>
+    <title>Cristian Daniel · Desenvolvedor Full-Stack</title>
     <link rel="icon" href="/favicon.png" type="image/png" sizes="64x64" />
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
     <script src="/theme-init.js"></script>
@@ -36,31 +35,61 @@
         "name": "Cristian Daniel",
         "jobTitle": "Desenvolvedor Full-Stack",
         "url": "https://portfolio-cristiandev.vercel.app/",
+        "image": "https://portfolio-cristiandev.vercel.app/og-image.jpg",
+        "address": { "@type": "PostalAddress", "addressLocality": "São Paulo", "addressRegion": "SP", "addressCountry": "BR" },
+        "alumniOf": { "@type": "CollegeOrUniversity", "name": "Fatec Ipiranga" },
+        "knowsAbout": ["Angular", "React", "TypeScript", "Node.js", "NestJS", "Spring Boot", "PostgreSQL", "Playwright"],
         "sameAs": ["https://github.com/CristianDaniel1", "https://www.linkedin.com/in/cristiandaniel1/"]
       }
     </script>
   </head>
   <body>
     <svg class="sprite" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-      <symbol id="i-logo" viewBox="0 0 256 256">
+      <symbol id="i-logo" viewBox="0 0 64 64">
+        <rect width="64" height="64" rx="14" fill="#8e2b3b" />
         <path
-          d="M216,96A88,88,0,1,0,72,163.83V240a8,8,0,0,0,11.58,7.16L128,225l44.43,22.21A8.07,8.07,0,0,0,176,248a8,8,0,0,0,8-8V163.83A87.85,87.85,0,0,0,216,96ZM56,96a72,72,0,1,1,72,72A72.08,72.08,0,0,1,56,96Zm16,0a56,56,0,1,1,56,56A56.06,56.06,0,0,1,72,96Z"
+          d="M27 24.9A10 10 0 1 0 27 39.1M33 22v20h4a10 10 0 0 0 0-20z"
+          fill="none"
+          stroke="#fff"
+          stroke-width="4.5"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+        />
+        <circle cx="53.5" cy="40" r="3.5" fill="#ffd369" />
+      </symbol>
+      <symbol id="i-copy" viewBox="0 0 24 24">
+        <g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+          <rect x="9" y="9" width="11" height="11" rx="2" />
+          <path d="M5 15V6a2 2 0 0 1 2-2h9" />
+        </g>
+      </symbol>
+      <symbol id="i-check" viewBox="0 0 24 24">
+        <path
+          d="m5 12.5 4.5 4.5L19 7.5"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="2"
+          stroke-linecap="round"
+          stroke-linejoin="round"
         />
       </symbol>
       <symbol id="i-github" viewBox="0 0 512 512">
         <path
+          fill="currentColor"
           d="M256 32C132.3 32 32 134.9 32 261.7c0 101.5 64.2 187.5 153.2 217.9a17.56 17.56 0 003.8.4c8.3 0 11.5-6.1 11.5-11.4 0-5.5-.2-19.9-.3-39.1a102.4 102.4 0 01-22.6 2.7c-43.1 0-52.9-33.5-52.9-33.5-10.2-26.5-24.9-33.6-24.9-33.6-19.5-13.7-.1-14.1 1.4-14.1h.1c22.5 2 34.3 23.8 34.3 23.8 11.2 19.6 26.2 25.1 39.6 25.1a63 63 0 0025.6-6c2-14.8 7.8-24.9 14.2-30.7-49.7-5.8-102-25.5-102-113.5 0-25.1 8.7-45.6 23-61.6-2.3-5.8-10-29.2 2.2-60.8a18.64 18.64 0 015-.5c8.1 0 26.4 3.1 56.6 24.1a208.21 208.21 0 01112.2 0c30.2-21 48.5-24.1 56.6-24.1a18.64 18.64 0 015 .5c12.2 31.6 4.5 55 2.2 60.8 14.3 16.1 23 36.6 23 61.6 0 88.2-52.4 107.6-102.3 113.3 8 7.1 15.2 21.1 15.2 42.5 0 30.7-.3 55.5-.3 63 0 5.4 3.1 11.5 11.4 11.5a19.35 19.35 0 004-.4C415.9 449.2 480 363.1 480 261.7 480 134.9 379.7 32 256 32z"
         />
       </symbol>
       <symbol id="i-linkedin" viewBox="0 0 512 512">
         <path
-          d="M444.17 32H70.28C49.85 32 32 46.7 32 66.89v374.72C32 461.91 49.85 480 70.28 480h373.78c20.54 0 35.94-18.21 35.94-38.39V66.89C480.12 46.7 464.6 32 444.17 32zm-273.3 373.43h-64.18V205.88h64.18zM141 175.54h-.46c-20.54 0-33.84-15.29-33.84-34.43 0-19.49 13.65-34.42 34.65-34.42s33.85 14.82 34.31 34.42c-.01 19.14-13.31 34.43-34.66 34.43zm264.43 229.89h-64.18V296.32c0-26.14-9.34-44-32.56-44-17.74 0-28.24 12-32.91 23.69-1.75 4.2-2.22 9.92-2.22 15.76v113.66h-64.18V205.88h64.18v27.77c9.34-13.3 23.93-32.44 57.88-32.44 42.13 0 74 27.77 74 87.64z"
+          fill="currentColor"
+          d="M444.17 32H70.28C49.85 32 32 46.7 32 66.89v374.72C32 461.910 49.85 480 70.28 480h373.78c20.54 0 35.940-18.21 35.94-38.39V66.89C480.12 46.7 464.6 32 444.170 32zm-273.3 373.43h-64.18V205.88h64.18zM141 175.54h-.46c-20.54 0-33.84-15.29-33.84-34.43 0-19.49 13.65-34.42 34.65-34.42s33.85 14.82 34.31 34.42c-.01 19.14-13.31 34.43-34.66 34.43zm264.43 229.89h-64.18V296.32c0-26.14-9.34-44-32.56-44-17.74 0-28.24 12-32.91 23.69-1.75 4.2-2.22 9.92-2.22 15.76v113.66h-64.18V205.88h64.18v27.77c9.34-13.3 23.93-32.44 57.88-32.44 42.13 0 74 27.77 74 87.64z"
         />
       </symbol>
-      <symbol id="i-mail" viewBox="0 0 512 512">
-        <path
-          d="M424 80H88a56.06 56.06 0 00-56 56v240a56.06 56.06 0 0056 56h336a56.06 56.06 0 0056-56V136a56.06 56.06 0 00-56-56zm-14.18 92.63l-144 112a16 16 0 01-19.64 0l-144-112a16 16 0 1119.64-25.26L256 251.73l134.18-104.36a16 16 0 0119.64 25.26z"
-        />
+      <symbol id="i-mail" viewBox="0 0 24 24">
+        <g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+          <rect x="3" y="5" width="18" height="14" rx="2.5" />
+          <path d="m4 7 8 6 8-6" />
+        </g>
       </symbol>
       <symbol id="i-code" viewBox="0 0 24 24">
         <g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
@@ -75,25 +104,39 @@
           <path d="M8 7h9v9" />
         </g>
       </symbol>
-      <symbol id="i-menu" viewBox="0 0 24 24">
-        <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
-          <path d="M3.75 6.75h16.5M3.75 12h16.5m-16.5 5.25h16.5" />
-        </g>
-      </symbol>
-      <symbol id="i-close" viewBox="0 0 24 24">
-        <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
-          <path d="M6 18 18 6M6 6l12 12" />
-        </g>
+      <symbol id="i-arrow-right" viewBox="0 0 24 24">
+        <path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
       </symbol>
       <symbol id="i-arrow-up" viewBox="0 0 24 24">
-        <g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-          <path d="M12 19V5M5 12l7-7 7 7" />
+        <path d="M12 19V5M5 12l7-7 7 7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+      </symbol>
+      <symbol id="i-pin" viewBox="0 0 24 24">
+        <g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M12 21s7-6.2 7-11.5A7 7 0 0 0 5 9.5C5 14.8 12 21 12 21z" />
+          <circle cx="12" cy="9.5" r="2.5" />
         </g>
       </symbol>
+      <symbol id="i-menu" viewBox="0 0 24 24">
+        <path
+          d="M3.75 6.75h16.5M3.75 12h16.5m-16.5 5.25h16.5"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="1.6"
+          stroke-linecap="round"
+        />
+      </symbol>
+      <symbol id="i-close" viewBox="0 0 24 24">
+        <path d="M6 18 18 6M6 6l12 12" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" />
+      </symbol>
       <symbol id="i-moon" viewBox="0 0 24 24">
-        <g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
-          <path d="M20 14.5A8 8 0 0 1 9.5 4 8 8 0 1 0 20 14.5z" />
-        </g>
+        <path
+          d="M20 14.5A8 8 0 0 1 9.5 4 8 8 0 1 0 20 14.5z"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="1.8"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+        />
       </symbol>
       <symbol id="i-sun" viewBox="0 0 24 24">
         <g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
@@ -103,725 +146,908 @@
       </symbol>
       <symbol id="i-socketio" viewBox="0 0 64 64">
         <circle cx="32" cy="32" r="29.6" fill="none" stroke="currentColor" stroke-width="4.8" />
-        <path d="M24.2 30.4 45.2 13.2 33.9 30.4zm5.9 3.2h9.7L18.8 50.8z" />
+        <path fill="currentColor" d="M24.2 30.4 45.2 13.2 33.9 30.4zm5.9 3.2h9.7L18.8 50.8z" />
       </symbol>
       <symbol id="i-express" viewBox="0 0 32 32">
         <path
-          d="M32 24.795c-1.164.296-1.884.013-2.53-.957l-4.594-6.356-.664-.88-5.365 7.257c-.613.873-1.256 1.253-2.4.944l6.87-9.222-6.396-8.33c1.1-.214 1.86-.105 2.535.88l4.765 6.435 4.8-6.4c.615-.873 1.276-1.205 2.38-.883l-2.48 3.288-3.36 4.375c-.4.5-.345.842.023 1.325L32 24.795zM.008 15.427l.562-2.764C2.1 7.193 8.37 4.92 12.694 8.3c2.527 1.988 3.155 4.8 3.03 7.95H1.48c-.214 5.67 3.867 9.092 9.07 7.346 1.825-.613 2.9-2.042 3.438-3.83.273-.896.725-1.036 1.567-.78-.43 2.236-1.4 4.104-3.45 5.273-3.063 1.75-7.435 1.184-9.735-1.248C1 21.6.434 19.812.18 17.9c-.04-.316-.12-.617-.18-.92q.008-.776.008-1.552zm1.498-.38h12.872c-.084-4.1-2.637-7.012-6.126-7.037-3.83-.03-6.58 2.813-6.746 7.037z"
+          fill="currentColor"
+          d="M32 24.795c-1.164.296-1.884.013-2.53-.957l-4.594-6.356-.664-.88-5.365 7.257c-.613.873-1.256 1.253-2.4.944l6.87-9.222-6.396-8.33c1.1-.214 1.86-.105 2.535.88l4.765 6.435 4.8-6.4c.615-.873 1.276-1.205 2.38-.883l-2.48 3.288-3.36 4.375c-.4.5-.345.842.023 1.325L32 24.795zM.008 15.427l.562-2.764C2.1 7.193 8.37 4.920 12.694 8.3c2.527 1.988 3.155 4.8 3.03 7.95H1.48c-.214 5.67 3.867 9.092 9.07 7.346 1.825-.613 2.900-2.042 3.438-3.830.273-.896.725-1.036 1.567-.78-.43 2.236-1.4 4.104-3.45 5.273-3.063 1.75-7.435 1.184-9.735-1.248C1 21.6.434 19.812.18 17.9c-.04-.316-.12-.617-.18-.92q.008-.776.008-1.552zm1.498-.38h12.872c-.084-4.1-2.637-7.012-6.126-7.037-3.83-.03-6.58 2.813-6.746 7.037z"
         />
-      </symbol>
-      <symbol id="i-zoom" viewBox="0 0 24 24">
-        <g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-          <circle cx="11" cy="11" r="7" />
-          <path d="M21 21l-4.35-4.35M11 8v6M8 11h6" />
-        </g>
-      </symbol>
-      <symbol id="i-chevron-left" viewBox="0 0 24 24">
-        <path d="M15 18l-6-6 6-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
-      </symbol>
-      <symbol id="i-chevron-right" viewBox="0 0 24 24">
-        <path d="M9 18l6-6-6-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
       </symbol>
       <symbol id="i-pause" viewBox="0 0 24 24">
         <path d="M8 5v14M16 5v14" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" />
       </symbol>
-      <symbol id="i-play" viewBox="0 0 24 24">
-        <path d="M8 5.5v13l10.5-6.5z" fill="currentColor" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" />
-      </symbol>
+      <symbol id="i-play" viewBox="0 0 24 24"><path d="M8 5.5v13l10.5-6.5z" fill="currentColor" /></symbol>
     </svg>
 
     <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
 
     <header class="header">
-      <div class="header-container container">
-        <a href="#inicio" class="header-name">
-          <svg class="icon icon-logo" aria-hidden="true">
-            <use href="#i-logo" />
-          </svg>
-          <span>Cristian<span class="header-name-span">Dev</span></span>
+      <div class="container header-inner">
+        <a href="#inicio" class="brand" aria-label="Cristian Daniel, voltar ao início">
+          <svg class="brand-mark" aria-hidden="true"><use href="#i-logo" /></svg>
+          <span>Cristian Daniel</span>
         </a>
-        <nav class="navbar" aria-label="Navegação principal">
-          <ul class="navbar-list" id="menu">
-            <li><a class="navbar-link" href="#sobre-mim">Sobre mim</a></li>
-            <li><a class="navbar-link" href="#tecnologias">Tecnologias</a></li>
-            <li><a class="navbar-link" href="#experiencia">Experiência</a></li>
-            <li><a class="navbar-link" href="#projetos">Projetos</a></li>
-            <li>
-              <a class="navbar-link navbar-cta" href="#contato">Contato</a>
-            </li>
+
+        <nav class="nav" aria-label="Navegação principal">
+          <ul class="nav-list" id="menu" popover>
+            <li><a class="nav-link" href="#sobre">Sobre</a></li>
+            <li><a class="nav-link" href="#experiencia">Experiência</a></li>
+            <li><a class="nav-link" href="#projetos">Projetos</a></li>
+            <li><a class="nav-link" href="#tecnologias">Tecnologias</a></li>
+            <li class="nav-item-mobile"><a class="nav-link" href="#contato">Contato</a></li>
           </ul>
-          <button type="button" class="theme-toggle" aria-label="Alternar entre tema claro e escuro" aria-pressed="false">
-            <svg class="icon icon-moon" aria-hidden="true">
-              <use href="#i-moon" />
-            </svg>
-            <svg class="icon icon-sun" aria-hidden="true">
-              <use href="#i-sun" />
-            </svg>
-          </button>
-          <button type="button" class="btn-menu" aria-label="Abrir e fechar menu" aria-controls="menu" aria-expanded="false">
-            <svg class="icon open-menu" aria-hidden="true">
-              <use href="#i-menu" />
-            </svg>
-            <svg class="icon close-menu hidden" aria-hidden="true">
-              <use href="#i-close" />
-            </svg>
-          </button>
         </nav>
+
+        <div class="header-actions">
+          <button type="button" class="icon-btn theme-toggle" aria-label="Alternar entre tema claro e escuro" aria-pressed="false">
+            <svg class="icon icon-moon" aria-hidden="true"><use href="#i-moon" /></svg>
+            <svg class="icon icon-sun" aria-hidden="true"><use href="#i-sun" /></svg>
+          </button>
+          <a href="#contato" class="btn btn-primary btn-sm header-cta">Contato</a>
+          <button type="button" class="icon-btn menu-btn" aria-label="Menu" popovertarget="menu">
+            <svg class="icon icon-open" aria-hidden="true"><use href="#i-menu" /></svg>
+            <svg class="icon icon-close" aria-hidden="true"><use href="#i-close" /></svg>
+          </button>
+        </div>
       </div>
     </header>
 
     <main id="conteudo">
       <!-- ============================ HERO ============================ -->
       <section class="hero" id="inicio">
-        <div class="container">
-          <div class="hero-grid">
-            <div class="hero-content">
-              <p class="hero-role">Desenvolvedor Full-Stack</p>
-              <h1 class="hero-title">
-                <span class="hero-title-line">Cristian Daniel</span>
-              </h1>
-              <p class="hero-description">
-                Bem-vindo! Veja a minha experiência, projetos, habilidades e trajetória até o momento. Sinta-se à vontade para entrar em
-                contato!
-              </p>
-              <div class="hero-cta">
-                <a class="btn btn-primary" href="#projetos">Ver projetos</a>
-                <a class="btn btn-ghost" href="#contato">Entrar em contato</a>
-                <ul class="hero-list">
-                  <li>
-                    <a
-                      href="https://github.com/CristianDaniel1"
-                      target="_blank"
-                      rel="noopener"
-                      class="social-link"
-                      aria-label="Perfil do GitHub"
-                      ><svg class="icon" aria-hidden="true">
-                        <use href="#i-github" /></svg
-                    ></a>
-                  </li>
-                  <li>
-                    <a
-                      href="https://www.linkedin.com/in/cristiandaniel1/"
-                      target="_blank"
-                      rel="noopener"
-                      class="social-link"
-                      aria-label="Perfil do LinkedIn"
-                      ><svg class="icon" aria-hidden="true">
-                        <use href="#i-linkedin" /></svg
-                    ></a>
-                  </li>
-                  <li>
-                    <a href="mailto:cristiandaniel.1050@gmail.com" class="social-link" aria-label="Enviar e-mail"
-                      ><svg class="icon" aria-hidden="true">
-                        <use href="#i-mail" /></svg
-                    ></a>
-                  </li>
-                </ul>
-              </div>
+        <div class="container hero-grid">
+          <div class="hero-copy">
+            <h1 class="hero-title">Cristian Daniel</h1>
+            <p class="hero-role">Desenvolvedor Full-Stack</p>
+            <p class="hero-text">
+              Bem-vindo! Veja a minha experiência, projetos, habilidades e trajetória até o momento. Sinta-se à vontade para entrar em
+              contato!
+            </p>
+            <div class="hero-actions">
+              <a class="btn btn-primary" href="#projetos">
+                Ver projetos
+                <svg class="icon btn-icon-move" aria-hidden="true"><use href="#i-arrow-right" /></svg>
+              </a>
+              <a class="btn btn-secondary" href="#contato">Entrar em contato</a>
             </div>
-
-            <figure class="showcase">
-              <div class="showcase-stage">
-                <a
-                  class="window window-back"
-                  href="https://sky-now.vercel.app"
-                  target="_blank"
-                  rel="noopener"
-                  aria-label="sky-now.vercel.app: abrir o site do SkyNow"
-                >
-                  <span class="window-bar" aria-hidden="true">
-                    <span class="window-dots"></span>
-                    <span class="window-url">sky-now.vercel.app</span>
-                  </span>
-                  <img
-                    class="window-shot"
-                    src="/src/assets/sky-now.webp"
-                    srcset="/src/assets/hero/sky-now-480.webp 480w, /src/assets/hero/sky-now-800.webp 800w"
-                    sizes="(max-width: 960px) 64vw, 340px"
-                    alt="Tela do SkyNow, app de clima e previsão do tempo"
-                    width="1280"
-                    height="800"
-                  />
+            <ul class="hero-meta">
+              <li class="hero-meta-item">
+                <svg class="icon" aria-hidden="true"><use href="#i-pin" /></svg>
+                São Paulo, SP
+              </li>
+              <li>
+                <a class="hero-meta-link" href="https://github.com/CristianDaniel1" target="_blank" rel="noopener">
+                  <svg class="icon" aria-hidden="true"><use href="#i-github" /></svg>
+                  GitHub
                 </a>
-                <a
-                  class="window window-mid"
-                  href="https://devtodev.vercel.app"
-                  target="_blank"
-                  rel="noopener"
-                  aria-label="devtodev.vercel.app: abrir o site do Dev to Dev"
-                >
-                  <span class="window-bar" aria-hidden="true">
-                    <span class="window-dots"></span>
-                    <span class="window-url">devtodev.vercel.app</span>
-                  </span>
-                  <img
-                    class="window-shot"
-                    src="/src/assets/dev-to-dev.webp"
-                    srcset="/src/assets/hero/dev-to-dev-480.webp 480w, /src/assets/hero/dev-to-dev-800.webp 800w"
-                    sizes="(max-width: 960px) 62vw, 330px"
-                    alt="Tela do Dev to Dev, site de quizzes comentados de programação"
-                    width="1280"
-                    height="800"
-                  />
+              </li>
+              <li>
+                <a class="hero-meta-link" href="https://www.linkedin.com/in/cristiandaniel1/" target="_blank" rel="noopener">
+                  <svg class="icon" aria-hidden="true"><use href="#i-linkedin" /></svg>
+                  LinkedIn
                 </a>
-                <a
-                  class="window window-front"
-                  href="https://github.com/CristianDaniel1/gwent-remake"
-                  target="_blank"
-                  rel="noopener"
-                  aria-label="github.com/CristianDaniel1/gwent-remake: ver o código do Gwent Remake"
-                >
-                  <span class="window-bar" aria-hidden="true">
-                    <span class="window-dots"></span>
-                    <span class="window-url">github.com/CristianDaniel1/gwent-remake</span>
-                  </span>
-                  <img
-                    class="window-shot window-shot-wide"
-                    src="/src/assets/gwent-remake.webp"
-                    srcset="/src/assets/hero/gwent-remake-480.webp 480w, /src/assets/hero/gwent-remake-800.webp 800w"
-                    sizes="(max-width: 960px) 76vw, 400px"
-                    fetchpriority="high"
-                    alt="Tela do Gwent Remake, partida do jogo de cartas"
-                    width="1440"
-                    height="810"
-                  />
-                </a>
-              </div>
-              <!-- <figcaption class="showcase-caption">Projetos em destaque. Clique em uma janela para abrir.</figcaption> -->
-            </figure>
+              </li>
+            </ul>
           </div>
 
-          <dl class="facts">
-            <div class="fact">
-              <dt>2 anos de experiência</dt>
-              <dd>Desenvolvendo e modernizando sistemas web em produção</dd>
+          <div class="hero-visual">
+            <div class="deck">
+              <a
+                class="deck-window frame"
+                data-pos="0"
+                href="https://github.com/CristianDaniel1/gwent-remake"
+                target="_blank"
+                rel="noopener"
+                data-caption="Gwent Remake · React, NestJS e Socket.IO"
+                aria-label="Gwent Remake: ver o código no GitHub"
+              >
+                <span class="frame-bar" aria-hidden="true">
+                  <span class="frame-dot"></span><span class="frame-dot"></span><span class="frame-dot"></span>
+                  <span class="frame-url">github.com/CristianDaniel1/gwent-remake</span>
+                </span>
+                <img
+                  class="frame-shot"
+                  src="/src/assets/hero/gwent-remake-800.webp"
+                  srcset="/src/assets/hero/gwent-remake-480.webp 480w, /src/assets/hero/gwent-remake-800.webp 800w"
+                  sizes="(max-width: 900px) 90vw, 420px"
+                  alt="Partida do Gwent Remake"
+                  width="1440"
+                  height="810"
+                  fetchpriority="high"
+                />
+              </a>
+              <a
+                class="deck-window frame"
+                data-pos="1"
+                tabindex="-1"
+                aria-hidden="true"
+                href="https://devtodev.vercel.app"
+                target="_blank"
+                rel="noopener"
+                data-caption="Dev to Dev · Angular 22 e Tailwind"
+                aria-label="Dev to Dev: abrir o site"
+              >
+                <span class="frame-bar" aria-hidden="true">
+                  <span class="frame-dot"></span><span class="frame-dot"></span><span class="frame-dot"></span>
+                  <span class="frame-url">devtodev.vercel.app</span>
+                </span>
+                <img
+                  class="frame-shot"
+                  src="/src/assets/hero/dev-to-dev-800.webp"
+                  srcset="/src/assets/hero/dev-to-dev-480.webp 480w, /src/assets/hero/dev-to-dev-800.webp 800w"
+                  sizes="(max-width: 900px) 90vw, 420px"
+                  alt="Página inicial do Dev to Dev"
+                  width="1280"
+                  height="800"
+                />
+              </a>
+              <a
+                class="deck-window frame"
+                data-pos="2"
+                tabindex="-1"
+                aria-hidden="true"
+                href="https://sky-now.vercel.app"
+                target="_blank"
+                rel="noopener"
+                data-caption="SkyNow · React e TanStack Query"
+                aria-label="SkyNow: abrir o site"
+              >
+                <span class="frame-bar" aria-hidden="true">
+                  <span class="frame-dot"></span><span class="frame-dot"></span><span class="frame-dot"></span>
+                  <span class="frame-url">sky-now.vercel.app</span>
+                </span>
+                <img
+                  class="frame-shot"
+                  src="/src/assets/hero/sky-now-800.webp"
+                  srcset="/src/assets/hero/sky-now-480.webp 480w, /src/assets/hero/sky-now-800.webp 800w"
+                  sizes="(max-width: 900px) 90vw, 420px"
+                  alt="Tela do SkyNow, app de clima"
+                  width="1280"
+                  height="800"
+                />
+              </a>
+              <a
+                class="deck-window frame"
+                data-pos="3"
+                tabindex="-1"
+                aria-hidden="true"
+                href="https://silverhand-store.vercel.app"
+                target="_blank"
+                rel="noopener"
+                data-caption="SilverHand · React, Node.js e PostgreSQL"
+                aria-label="SilverHand: abrir o site"
+              >
+                <span class="frame-bar" aria-hidden="true">
+                  <span class="frame-dot"></span><span class="frame-dot"></span><span class="frame-dot"></span>
+                  <span class="frame-url">silverhand-store.vercel.app</span>
+                </span>
+                <img
+                  class="frame-shot"
+                  src="/src/assets/silverhand.webp"
+                  srcset="/src/assets/projects/thumbs/silverhand.webp 480w, /src/assets/silverhand.webp 1903w"
+                  sizes="(max-width: 900px) 90vw, 420px"
+                  alt="Página inicial do SilverHand"
+                  width="1903"
+                  height="1070"
+                  loading="lazy"
+                />
+              </a>
             </div>
-            <div class="fact">
-              <dt>Fatec Ipiranga</dt>
-              <dd>Análise e Desenvolvimento de Sistemas, concluído em jun 2026</dd>
+
+            <div class="deck-controls">
+              <p class="deck-caption">Gwent Remake · React, NestJS e Socket.IO</p>
+              <div class="deck-dots" role="group" aria-label="Escolher projeto em destaque">
+                <button type="button" class="deck-dot" aria-pressed="true"><span class="visually-hidden">Gwent Remake</span></button>
+                <button type="button" class="deck-dot" aria-pressed="false"><span class="visually-hidden">Dev to Dev</span></button>
+                <button type="button" class="deck-dot" aria-pressed="false"><span class="visually-hidden">SkyNow</span></button>
+                <button type="button" class="deck-dot" aria-pressed="false"><span class="visually-hidden">SilverHand</span></button>
+              </div>
+              <button type="button" class="pause-btn deck-pause" aria-pressed="false">
+                <svg class="icon icon-pause" aria-hidden="true"><use href="#i-pause" /></svg>
+                <svg class="icon icon-play" aria-hidden="true"><use href="#i-play" /></svg>
+                <span class="visually-hidden">Pausar animação</span>
+              </button>
             </div>
-            <div class="fact">
-              <dt>Projetos no GitHub</dt>
-              <dd>Aplicações web do front-end ao banco de dados, com o código aberto</dd>
+          </div>
+        </div>
+
+        <div class="container">
+          <dl class="stats reveal">
+            <div class="stat">
+              <dt class="stat-label">Experiência</dt>
+              <dd class="stat-value">2 anos</dd>
+            </div>
+            <div class="stat">
+              <dt class="stat-label">Formação</dt>
+              <dd class="stat-value">ADS · Fatec</dd>
+            </div>
+            <div class="stat">
+              <dt class="stat-label">Stack principal</dt>
+              <dd class="stat-value">Angular · React · Node</dd>
+            </div>
+            <div class="stat">
+              <dt class="stat-label">Projetos próprios</dt>
+              <dd class="stat-value">Código aberto</dd>
             </div>
           </dl>
         </div>
       </section>
-
-      <section class="section" id="sobre-mim">
-        <div class="container">
-          <div class="section-head">
-            <h2 class="section-title">Sobre mim</h2>
-          </div>
-          <div class="about-grid">
-            <!-- Cartão de perfil -->
-            <aside class="profile-card" aria-label="Perfil">
-              <img
-                class="profile-photo"
-                src="/src/assets/cris-foto.jpg"
-                alt="Foto de Cristian Daniel"
-                width="300"
-                height="400"
-                loading="lazy"
-                decoding="async"
-              />
-              <div class="profile-info">
-                <p class="profile-name">Cristian Daniel</p>
-                <p class="profile-role">Desenvolvedor Full-Stack</p>
-                <ul class="profile-links">
-                  <li>
-                    <a
-                      href="https://github.com/CristianDaniel1"
-                      target="_blank"
-                      rel="noopener"
-                      class="social-link"
-                      aria-label="Perfil do GitHub"
-                      ><svg class="icon" aria-hidden="true">
-                        <use href="#i-github" /></svg
-                    ></a>
-                  </li>
-                  <li>
-                    <a
-                      href="https://www.linkedin.com/in/cristiandaniel1/"
-                      target="_blank"
-                      rel="noopener"
-                      class="social-link"
-                      aria-label="Perfil do LinkedIn"
-                      ><svg class="icon" aria-hidden="true">
-                        <use href="#i-linkedin" /></svg
-                    ></a>
-                  </li>
-                </ul>
+      <section class="section" id="sobre" aria-labelledby="sobre-title">
+        <div class="container about-grid">
+          <img
+            class="about-photo reveal"
+            src="/src/assets/cris-foto.jpg"
+            alt="Foto de Cristian Daniel"
+            width="300"
+            height="400"
+            loading="lazy"
+            decoding="async"
+          />
+          <div class="reveal">
+            <p class="eyebrow">Sobre mim</p>
+            <h2 class="about-title" id="sobre-title">
+              Decidi ser desenvolvedor pela ideia da criação, acho incrível pegar uma ideia e vê-la funcionando numa tela.
+            </h2>
+            <p class="about-text">
+              Sou <strong class="about-strong">desenvolvedor Full-Stack</strong> e trabalho com desenvolvimento web desde 2025, fazendo
+              modernização de código legado, correções de bugs e refatoração de sistemas em produção, seguindo a prática de escrever testes
+              automatizados com Playwright, Karma/Jasmine e uso IA como apoio no desenvolvimento.
+            </p>
+            <dl class="about-facts">
+              <div class="about-fact">
+                <dt class="about-fact-label">Formação</dt>
+                <dd class="about-fact-value">Análise e Desenvolvimento de Sistemas pela Fatec Ipiranga</dd>
               </div>
-            </aside>
-
-            <div class="about-text">
-              <p class="about-lead">
-                Decidi ser desenvolvedor pela ideia da criação, acho incrível pegar uma ideia e vê-la funcionando numa tela.
-              </p>
-              <p class="about-more">
-                Sou <strong class="mark">desenvolvedor Full-Stack</strong> e trabalho com desenvolvimento web desde 2025, fazendo
-                modernização de código legado, correções de bugs e refatoração de sistemas em produção, seguindo a prática de escrever
-                testes automatizados com Playwright, Karma/Jasmine e uso IA como apoio no desenvolvimento.
-              </p>
-
-              <dl class="about-list">
-                <div class="about-item">
-                  <dt>Formação</dt>
-                  <dd>
-                    <strong>Análise e Desenvolvimento de Sistemas, Fatec Ipiranga</strong>
-                    Concluído em jun 2026, com estudos em C, SQL, Java e programação web.
-                  </dd>
-                </div>
-                <div class="about-item">
-                  <dt>Principais tecnologias</dt>
-                  <dd>
-                    <strong>React, Angular e Spring Boot</strong>
-                    Do front-end ao back-end.
-                  </dd>
-                </div>
-              </dl>
-            </div>
+              <div class="about-fact">
+                <dt class="about-fact-label">Foco</dt>
+                <dd class="about-fact-value">Angular, React e Node.js, com Spring Boot no back-end</dd>
+              </div>
+              <div class="about-fact">
+                <dt class="about-fact-label">Idiomas</dt>
+                <dd class="about-fact-value">Português nativo, espanhol fluente e inglês intermediário</dd>
+              </div>
+            </dl>
           </div>
         </div>
       </section>
-
-      <section class="section section-alt" id="tecnologias">
+      <section class="section section-muted" id="experiencia" aria-labelledby="experiencia-title">
         <div class="container">
-          <div class="section-head">
-            <h2 class="section-title">Tecnologias</h2>
-            <p class="section-lead">As ferramentas que uso no dia a dia e nos meus projetos.</p>
+          <div class="section-head reveal">
+            <p class="eyebrow">Experiência</p>
+            <h2 class="section-title" id="experiencia-title">Trajetória profissional</h2>
           </div>
-          <dl class="stack-list">
-            <div class="stack-row">
-              <dt>Interface</dt>
-              <dd>
-                <ul class="chips">
-                  <li class="chip"><img src="/src/assets/icons/react-icon.svg" alt="" width="20" height="20" />React</li>
-                  <li class="chip"><img src="/src/assets/icons/angular-icon.svg" alt="" width="20" height="20" />Angular</li>
-                  <li class="chip"><img src="/src/assets/icons/ts-icon.svg" alt="" width="20" height="20" />TypeScript</li>
-                  <li class="chip"><img src="/src/assets/icons/js-icon.svg" alt="" width="20" height="20" />JavaScript</li>
-                  <li class="chip"><img src="/src/assets/icons/tailwind-icon.svg" alt="" width="20" height="20" />Tailwind</li>
-                  <li class="chip"><img src="/src/assets/icons/tanstack-query-icon.svg" alt="" width="20" height="20" />TanStack Query</li>
-                  <li class="chip"><img src="/src/assets/icons/framer-motion-icon.png" alt="" width="20" height="20" />Framer Motion</li>
-                  <li class="chip"><img src="/src/assets/icons/react-icon.svg" alt="" width="20" height="20" />React Native</li>
-                </ul>
-              </dd>
+
+          <article class="company reveal">
+            <div class="company-head">
+              <span class="company-logo" aria-hidden="true">LYE</span>
+              <div>
+                <h3 class="company-name">LYE Consultoria</h3>
+                <p class="company-meta">São Paulo, SP · jan 2025 a dez 2026</p>
+              </div>
             </div>
-            <div class="stack-row">
-              <dt>API</dt>
-              <dd>
-                <ul class="chips">
-                  <li class="chip"><img src="/src/assets/icons/spring-icon.svg" alt="" width="20" height="20" />Spring Boot</li>
-                  <li class="chip"><img src="/src/assets/icons/nestjs.svg" alt="" width="20" height="20" />NestJS</li>
-                  <li class="chip"><img src="/src/assets/icons/node-icon.svg" alt="" width="20" height="20" />Node.js</li>
-                  <li class="chip">
-                    <svg class="icon" aria-hidden="true">
-                      <use href="#i-express" /></svg
-                    >Express
+
+            <ol class="roles">
+              <li class="role">
+                <div class="role-head">
+                  <h4 class="role-title">Desenvolvedor <span class="nowrap">Front-End</span> Júnior</h4>
+                  <p class="role-date">abr 2026 a dez 2026</p>
+                </div>
+                <ul class="role-tasks">
+                  <li class="role-task">
+                    Iniciei a migração gradual das principais telas de AngularJS para Angular 22, mantendo os módulos legado e moderno
+                    integrados durante a transição.
+                  </li>
+                  <li class="role-task">Desenvolvi as novas telas com Angular Signals, TypeScript e Tailwind CSS.</li>
+                  <li class="role-task">Implementei testes unitários e end-to-end com Vitest, Playwright, Karma e Jasmine.</li>
+                  <li class="role-task">
+                    Corrigi bugs e criei funcionalidades no sistema legado, e fiz code review das entregas da equipe.
                   </li>
                 </ul>
-              </dd>
-            </div>
-            <div class="stack-row">
-              <dt>Dados</dt>
-              <dd>
-                <ul class="chips">
-                  <li class="chip"><img src="/src/assets/icons/PostgresSQL-icon.svg" alt="" width="20" height="20" />PostgreSQL</li>
-                  <li class="chip"><img src="/src/assets/icons/mongodb-icon-dark.svg" alt="" width="20" height="20" />MongoDB</li>
+                <ul class="pills" aria-label="Tecnologias usadas">
+                  <li class="pill">Angular</li>
+                  <li class="pill">TypeScript</li>
+                  <li class="pill">Tailwind</li>
+                  <li class="pill">Vitest</li>
+                  <li class="pill">Playwright</li>
                 </ul>
-              </dd>
-            </div>
-            <div class="stack-row">
-              <dt>Testes</dt>
-              <dd>
-                <ul class="chips">
-                  <li class="chip"><img src="/src/assets/icons/playwright.svg" alt="" width="20" height="20" />Playwright</li>
-                  <li class="chip chip-plain">Vitest</li>
-                  <li class="chip"><img src="/src/assets/icons/jest.svg" alt="" width="20" height="20" />Jest</li>
-                  <li class="chip chip-plain">Karma</li>
-                  <li class="chip chip-plain">Jasmine</li>
+              </li>
+              <li class="role">
+                <div class="role-head">
+                  <h4 class="role-title">Desenvolvedor Full-Stack (Estágio)</h4>
+                  <p class="role-date">jan 2025 a abr 2026</p>
+                </div>
+                <ul class="role-tasks">
+                  <li class="role-task">
+                    Desenvolvi melhorias e funcionalidades no front-end com JavaScript, AngularJS, jQuery e Bootstrap.
+                  </li>
+                  <li class="role-task">Fiz manutenção e corrigi bugs em serviços de back-end com Node.js e Spring Boot.</li>
+                  <li class="role-task">Refatorei módulos legados para JavaScript moderno (ES6+), melhorando a legibilidade do código.</li>
+                  <li class="role-task">Analisei e resolvi problemas reportados por clientes.</li>
                 </ul>
-              </dd>
-            </div>
-            <div class="stack-row">
-              <dt>Ferramentas</dt>
-              <dd>
-                <ul class="chips">
-                  <li class="chip"><img src="/src/assets/icons/docker.svg" alt="" width="20" height="20" />Docker</li>
-                  <li class="chip"><img src="/src/assets/icons/git-icon.svg" alt="" width="20" height="20" />Git</li>
-                  <li class="chip"><img src="/src/assets/icons/gitlab-icon.svg" alt="" width="20" height="20" />GitLab</li>
+                <ul class="pills" aria-label="Tecnologias usadas">
+                  <li class="pill">JavaScript</li>
+                  <li class="pill">AngularJS</li>
+                  <li class="pill">Node.js</li>
+                  <li class="pill">Spring Boot</li>
+                  <li class="pill">GitLab</li>
                 </ul>
-              </dd>
-            </div>
-          </dl>
+              </li>
+            </ol>
+          </article>
         </div>
       </section>
-
-      <section class="section" id="experiencia">
+      <section class="section" id="projetos" aria-labelledby="projetos-title">
         <div class="container">
-          <div class="section-head">
-            <h2 class="section-title">Experiência</h2>
-            <p class="section-lead">Minha trajetória profissional até aqui.</p>
+          <div class="section-head reveal">
+            <p class="eyebrow">Projetos</p>
+            <h2 class="section-title" id="projetos-title">Projetos em destaque</h2>
+            <p class="section-lead">Aplicações completas, com o código aberto no GitHub.</p>
           </div>
 
-          <div class="timeline">
-            <article class="job job-current">
-              <div class="job-side">
-                <h3 class="job-role">Desenvolvedor <span class="nowrap">Front-End</span> Júnior</h3>
-                <h4 class="job-company">LYE Consultoria</h4>
-                <div class="job-meta">
-                  <p class="job-date">abr 2026 a dez 2026</p>
+          <article class="case">
+            <div class="case-gallery reveal">
+              <div class="frame">
+                <div class="frame-bar" aria-hidden="true">
+                  <span class="frame-dot"></span><span class="frame-dot"></span><span class="frame-dot"></span>
+                </div>
+                <div class="shots">
+                  <a
+                    class="shot-link"
+                    href="https://github.com/CristianDaniel1/gwent-remake"
+                    target="_blank"
+                    rel="noopener"
+                    tabindex="-1"
+                    aria-label="Ver o código do Gwent Remake no GitHub"
+                  >
+                    <img
+                      class="frame-shot"
+                      src="/src/assets/gwent-remake.webp"
+                      alt="Gwent Remake: partida contra outro jogador"
+                      width="1440"
+                      height="810"
+                      loading="lazy"
+                      decoding="async"
+                    />
+                    <span class="shot-hint" aria-hidden="true"
+                      >Ver código <svg class="icon"><use href="#i-external" /></svg
+                    ></span>
+                  </a>
+                  <a
+                    class="shot-link"
+                    href="https://github.com/CristianDaniel1/gwent-remake"
+                    target="_blank"
+                    rel="noopener"
+                    tabindex="-1"
+                    aria-label="Ver o código do Gwent Remake no GitHub"
+                  >
+                    <img
+                      class="frame-shot"
+                      src="/src/assets/projects/gwent-cards.webp"
+                      alt="Gwent Remake: coleção de cartas"
+                      width="1440"
+                      height="810"
+                      loading="lazy"
+                      decoding="async"
+                    />
+                    <span class="shot-hint" aria-hidden="true"
+                      >Ver código <svg class="icon"><use href="#i-external" /></svg
+                    ></span>
+                  </a>
+                  <a
+                    class="shot-link"
+                    href="https://github.com/CristianDaniel1/gwent-remake"
+                    target="_blank"
+                    rel="noopener"
+                    tabindex="-1"
+                    aria-label="Ver o código do Gwent Remake no GitHub"
+                  >
+                    <img
+                      class="frame-shot"
+                      src="/src/assets/projects/gwent-deck.webp"
+                      alt="Gwent Remake: montagem do deck"
+                      width="1440"
+                      height="810"
+                      loading="lazy"
+                      decoding="async"
+                    />
+                    <span class="shot-hint" aria-hidden="true"
+                      >Ver código <svg class="icon"><use href="#i-external" /></svg
+                    ></span>
+                  </a>
                 </div>
               </div>
-              <div class="job-main">
-                <div class="prose">
-                  <p>
-                    Iniciei a migração gradual das principais telas de AngularJS para Angular 22, com Signals, TypeScript e Tailwind CSS,
-                    mantendo os módulos legado e moderno funcionando juntos durante a transição.
-                  </p>
-                  <p>
-                    Também desenvolvi novas funcionalidades e corrigi bugs no sistema legado, escrevi testes unitários e end-to-end e fiz
-                    code review das entregas da equipe.
-                  </p>
-                </div>
-                <h5 class="job-tech-title">Tecnologias utilizadas</h5>
-                <ul class="chips">
-                  <li class="chip"><img src="/src/assets/icons/angular-icon.svg" alt="" width="20" height="20" />Angular</li>
-                  <li class="chip"><img src="/src/assets/icons/ts-icon.svg" alt="" width="20" height="20" />TypeScript</li>
-                  <li class="chip"><img src="/src/assets/icons/tailwind-icon.svg" alt="" width="20" height="20" />Tailwind</li>
-                  <li class="chip"><img src="/src/assets/icons/playwright.svg" alt="" width="20" height="20" />Playwright</li>
-                  <li class="chip chip-plain">Vitest</li>
-                  <li class="chip"><img src="/src/assets/icons/claude-ai-icon.svg" alt="" width="20" height="20" />Claude</li>
-                </ul>
-              </div>
-            </article>
-
-            <article class="job">
-              <div class="job-side">
-                <h3 class="job-role">Estagiário Full-Stack</h3>
-                <h4 class="job-company">LYE Consultoria</h4>
-                <div class="job-meta">
-                  <p class="job-date">jan 2025 a abr 2026</p>
-                </div>
-              </div>
-              <div class="job-main">
-                <div class="prose">
-                  <p>
-                    Desenvolvi melhorias e novas funcionalidades e corrigi bugs no front-end com AngularJS, além de dar manutenção nos
-                    serviços de back-end em Node.js e Spring Boot.
-                  </p>
-                  <p>Refatorei módulos legados para JavaScript moderno (ES6+) e ajudei a resolver problemas reportados pelos clientes.</p>
-                </div>
-                <h5 class="job-tech-title">Tecnologias utilizadas</h5>
-                <ul class="chips">
-                  <li class="chip"><img src="/src/assets/icons/js-icon.svg" alt="" width="20" height="20" />JavaScript</li>
-                  <li class="chip"><img src="/src/assets/icons/angularjs-icon.svg" alt="" width="20" height="20" />AngularJS</li>
-                  <li class="chip"><img src="/src/assets/icons/bootstrap-icon.svg" alt="" width="20" height="20" />Bootstrap</li>
-                  <li class="chip"><img src="/src/assets/icons/node-icon.svg" alt="" width="20" height="20" />Node.js</li>
-                  <li class="chip"><img src="/src/assets/icons/spring-icon.svg" alt="" width="20" height="20" />Spring Boot</li>
-                </ul>
-              </div>
-            </article>
-          </div>
-        </div>
-      </section>
-
-      <section class="section section-alt" id="projetos">
-        <div class="container">
-          <div class="section-head">
-            <h2 class="section-title">Projetos</h2>
-            <div class="filters" role="group" aria-label="Filtrar projetos">
-              <button type="button" class="filter is-active" data-filter="todos" aria-pressed="true">Todos</button>
-              <button type="button" class="filter" data-filter="fullstack" aria-pressed="false">Full-Stack</button>
-              <button type="button" class="filter" data-filter="frontend" aria-pressed="false">Front-End</button>
+              <fieldset class="thumbs">
+                <legend class="visually-hidden">Telas do Gwent Remake</legend>
+                <label class="thumb">
+                  <input class="thumb-input visually-hidden" type="radio" name="gwent-tela" checked />
+                  <img
+                    class="thumb-img"
+                    src="/src/assets/projects/thumbs/gwent-remake.webp"
+                    alt=""
+                    width="480"
+                    height="270"
+                    loading="lazy"
+                  />
+                  <span class="visually-hidden">Partida</span>
+                </label>
+                <label class="thumb">
+                  <input class="thumb-input visually-hidden" type="radio" name="gwent-tela" />
+                  <img
+                    class="thumb-img"
+                    src="/src/assets/projects/thumbs/gwent-cards.webp"
+                    alt=""
+                    width="480"
+                    height="270"
+                    loading="lazy"
+                  />
+                  <span class="visually-hidden">Cartas</span>
+                </label>
+                <label class="thumb">
+                  <input class="thumb-input visually-hidden" type="radio" name="gwent-tela" />
+                  <img class="thumb-img" src="/src/assets/projects/thumbs/gwent-deck.webp" alt="" width="480" height="270" loading="lazy" />
+                  <span class="visually-hidden">Deck</span>
+                </label>
+              </fieldset>
             </div>
-          </div>
 
-          <article class="project project-featured" data-kind="fullstack">
-            <a
-              href="https://github.com/CristianDaniel1/gwent-remake"
-              class="project-media"
-              target="_blank"
-              rel="noopener"
-              aria-label="Ver o código do Gwent Remake no GitHub"
-            >
-              <img
-                src="/src/assets/gwent-remake.webp"
-                loading="lazy"
-                alt="Partida do Gwent Remake contra o computador, com uma carta ampliada"
-                width="1440"
-                height="810"
-              />
-            </a>
-            <div class="project-body">
-              <h3 class="project-title">Gwent Remake</h3>
-              <p class="project-desc">
-                Jogo de cartas de The Witcher 3 com multiplayer online, espectadores, replays e histórico de partidas.
+            <div class="case-body reveal">
+              <p class="case-kind">Full-Stack · Jogo multiplayer</p>
+              <h3 class="case-title">Gwent Remake</h3>
+              <p class="case-desc">
+                Jogo de cartas multiplayer em tempo real, baseado no Gwent de The Witcher 3, em monorepo com regras compartilhadas entre
+                front-end e servidor.
               </p>
-              <ul class="chips chips-small">
-                <li class="chip"><img src="/src/assets/icons/react-icon.svg" alt="" width="18" height="18" />React</li>
-                <li class="chip"><img src="/src/assets/icons/nestjs.svg" alt="" width="18" height="18" />NestJS</li>
-                <li class="chip"><img src="/src/assets/icons/PostgresSQL-icon.svg" alt="" width="18" height="18" />PostgreSQL</li>
-                <li class="chip">
-                  <svg class="icon" aria-hidden="true"><use href="#i-socketio" /></svg>Socket.IO
-                </li>
+              <ul class="case-points">
+                <li class="case-point">Servidor autoritativo em NestJS e Socket.IO que valida cada jogada</li>
+                <li class="case-point">Espectadores, reconexão e salas por código</li>
+                <li class="case-point">Autenticação, histórico, replays e ranking diário com PostgreSQL e Prisma</li>
+                <li class="case-point">Testes unitários, de API e E2E com Vitest e Playwright</li>
               </ul>
-              <div class="project-links">
-                <a href="https://github.com/CristianDaniel1/gwent-remake" target="_blank" rel="noopener" class="btn btn-primary btn-small">
-                  <svg class="icon" aria-hidden="true">
-                    <use href="#i-code" />
-                  </svg>
+              <ul class="pills" aria-label="Tecnologias usadas">
+                <li class="pill">React</li>
+                <li class="pill">TypeScript</li>
+                <li class="pill">NestJS</li>
+                <li class="pill">PostgreSQL</li>
+                <li class="pill">Socket.IO</li>
+              </ul>
+              <div class="case-links">
+                <a class="btn btn-primary btn-sm" href="https://github.com/CristianDaniel1/gwent-remake" target="_blank" rel="noopener">
+                  <svg class="icon" aria-hidden="true"><use href="#i-code" /></svg>
                   Ver código
                 </a>
               </div>
             </div>
           </article>
 
-          <div class="projects-grid">
-            <article class="project" data-kind="frontend">
-              <a
-                href="https://devtodev.vercel.app"
-                class="project-media"
-                target="_blank"
-                rel="noopener"
-                aria-label="Abrir o site do Dev to Dev"
-              >
-                <img
-                  src="/src/assets/dev-to-dev.webp"
-                  loading="lazy"
-                  alt="Página inicial do Dev to Dev, com uma questão de JavaScript"
-                  width="1280"
-                  height="800"
-                />
-              </a>
-              <div class="project-body">
-                <h3 class="project-title">Dev to Dev</h3>
-                <p class="project-desc">Quizzes comentados e recursos para devs, com revisão e trilhas.</p>
-                <ul class="chips chips-small">
-                  <li class="chip"><img src="/src/assets/icons/angular-icon.svg" alt="" width="18" height="18" />Angular</li>
-                  <li class="chip"><img src="/src/assets/icons/ts-icon.svg" alt="" width="18" height="18" />TypeScript</li>
-                  <li class="chip"><img src="/src/assets/icons/tailwind-icon.svg" alt="" width="18" height="18" />Tailwind</li>
-                </ul>
-                <div class="project-links">
-                  <a href="https://devtodev.vercel.app" target="_blank" rel="noopener" class="btn btn-primary btn-small">
-                    <svg class="icon" aria-hidden="true">
-                      <use href="#i-external" />
-                    </svg>
-                    Ver site
+          <article class="case case-reverse">
+            <div class="case-gallery reveal">
+              <div class="frame">
+                <div class="frame-bar" aria-hidden="true">
+                  <span class="frame-dot"></span><span class="frame-dot"></span><span class="frame-dot"></span>
+                </div>
+                <div class="shots">
+                  <a
+                    class="shot-link"
+                    href="https://devtodev.vercel.app"
+                    target="_blank"
+                    rel="noopener"
+                    tabindex="-1"
+                    aria-label="Abrir o site do Dev to Dev"
+                  >
+                    <img
+                      class="frame-shot"
+                      src="/src/assets/dev-to-dev.webp"
+                      alt="Dev to Dev: página inicial com uma questão de JavaScript"
+                      width="1280"
+                      height="800"
+                      loading="lazy"
+                      decoding="async"
+                    />
+                    <span class="shot-hint" aria-hidden="true"
+                      >Ver site <svg class="icon"><use href="#i-external" /></svg
+                    ></span>
                   </a>
-                  <a href="https://github.com/CristianDaniel1/dev-to-dev" target="_blank" rel="noopener" class="btn btn-ghost btn-small">
-                    <svg class="icon" aria-hidden="true">
-                      <use href="#i-code" />
-                    </svg>
-                    Ver código
+                  <a
+                    class="shot-link"
+                    href="https://devtodev.vercel.app"
+                    target="_blank"
+                    rel="noopener"
+                    tabindex="-1"
+                    aria-label="Abrir o site do Dev to Dev"
+                  >
+                    <img
+                      class="frame-shot"
+                      src="/src/assets/projects/devtodev-quiz.webp"
+                      alt="Dev to Dev: quiz com resposta comentada"
+                      width="1280"
+                      height="800"
+                      loading="lazy"
+                      decoding="async"
+                    />
+                    <span class="shot-hint" aria-hidden="true"
+                      >Ver site <svg class="icon"><use href="#i-external" /></svg
+                    ></span>
+                  </a>
+                  <a
+                    class="shot-link"
+                    href="https://devtodev.vercel.app"
+                    target="_blank"
+                    rel="noopener"
+                    tabindex="-1"
+                    aria-label="Abrir o site do Dev to Dev"
+                  >
+                    <img
+                      class="frame-shot"
+                      src="/src/assets/projects/devtodev-trilha.webp"
+                      alt="Dev to Dev: trilha de estudos"
+                      width="1280"
+                      height="800"
+                      loading="lazy"
+                      decoding="async"
+                    />
+                    <span class="shot-hint" aria-hidden="true"
+                      >Ver site <svg class="icon"><use href="#i-external" /></svg
+                    ></span>
                   </a>
                 </div>
               </div>
-            </article>
-            <article class="project" data-kind="fullstack">
+              <fieldset class="thumbs">
+                <legend class="visually-hidden">Telas do Dev to Dev</legend>
+                <label class="thumb">
+                  <input class="thumb-input visually-hidden" type="radio" name="devtodev-tela" checked />
+                  <img class="thumb-img" src="/src/assets/projects/thumbs/dev-to-dev.webp" alt="" width="480" height="300" loading="lazy" />
+                  <span class="visually-hidden">Início</span>
+                </label>
+                <label class="thumb">
+                  <input class="thumb-input visually-hidden" type="radio" name="devtodev-tela" />
+                  <img
+                    class="thumb-img"
+                    src="/src/assets/projects/thumbs/devtodev-quiz.webp"
+                    alt=""
+                    width="480"
+                    height="300"
+                    loading="lazy"
+                  />
+                  <span class="visually-hidden">Quiz</span>
+                </label>
+                <label class="thumb">
+                  <input class="thumb-input visually-hidden" type="radio" name="devtodev-tela" />
+                  <img
+                    class="thumb-img"
+                    src="/src/assets/projects/thumbs/devtodev-trilha.webp"
+                    alt=""
+                    width="480"
+                    height="300"
+                    loading="lazy"
+                  />
+                  <span class="visually-hidden">Trilhas</span>
+                </label>
+              </fieldset>
+            </div>
+
+            <div class="case-body reveal">
+              <p class="case-kind">Front-End · Plataforma de estudos</p>
+              <h3 class="case-title">Dev to Dev</h3>
+              <p class="case-desc">
+                Plataforma de estudos de programação com mais de 250 perguntas comentadas, recursos para devs, glossário, trilhas e busca
+                global.
+              </p>
+              <ul class="case-points">
+                <li class="case-point">Angular 22 com Signals, componentes standalone e sem Zone.js</li>
+                <li class="case-point">Rotas pré-renderizadas com Angular SSR e conteúdo validado com Zod</li>
+                <li class="case-point">Testes E2E com checagem de acessibilidade (Playwright e axe)</li>
+                <li class="case-point">CI com GitHub Actions e deploy na Vercel</li>
+              </ul>
+              <ul class="pills" aria-label="Tecnologias usadas">
+                <li class="pill">Angular</li>
+                <li class="pill">TypeScript</li>
+                <li class="pill">Tailwind</li>
+                <li class="pill">Playwright</li>
+              </ul>
+              <div class="case-links">
+                <a class="btn btn-primary btn-sm" href="https://devtodev.vercel.app" target="_blank" rel="noopener">
+                  <svg class="icon" aria-hidden="true"><use href="#i-external" /></svg>
+                  Ver site
+                </a>
+                <a class="btn btn-secondary btn-sm" href="https://github.com/CristianDaniel1/dev-to-dev" target="_blank" rel="noopener">
+                  <svg class="icon" aria-hidden="true"><use href="#i-code" /></svg>
+                  Ver código
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <h3 class="projects-subtitle reveal">Outros projetos</h3>
+          <ul class="cards reveal">
+            <li class="card">
               <a
+                class="shot-link"
                 href="https://silverhand-store.vercel.app"
-                class="project-media"
                 target="_blank"
                 rel="noopener"
+                tabindex="-1"
                 aria-label="Abrir o site do SilverHand"
               >
                 <img
-                  src="/src/assets/silverhand.webp"
-                  loading="lazy"
+                  class="card-img"
+                  src="/src/assets/projects/thumbs/silverhand.webp"
+                  srcset="/src/assets/projects/thumbs/silverhand.webp 480w, /src/assets/silverhand.webp 1903w"
+                  sizes="(max-width: 560px) 90vw, (max-width: 1000px) 45vw, 270px"
                   alt="SilverHand, e-commerce de guitarras"
-                  width="1903"
-                  height="1070"
-                />
-              </a>
-              <div class="project-body">
-                <h3 class="project-title">SilverHand</h3>
-                <p class="project-desc">E-commerce de guitarras, do front-end ao banco de dados.</p>
-                <ul class="chips chips-small">
-                  <li class="chip"><img src="/src/assets/icons/react-icon.svg" alt="" width="18" height="18" />React</li>
-                  <li class="chip"><img src="/src/assets/icons/node-icon.svg" alt="" width="18" height="18" />Node.js</li>
-                  <li class="chip"><img src="/src/assets/icons/PostgresSQL-icon.svg" alt="" width="18" height="18" />PostgreSQL</li>
-                </ul>
-                <div class="project-links">
-                  <a href="https://silverhand-store.vercel.app" target="_blank" rel="noopener" class="btn btn-primary btn-small">
-                    <svg class="icon" aria-hidden="true">
-                      <use href="#i-external" />
-                    </svg>
-                    Ver site
-                  </a>
-                  <a
-                    href="https://github.com/CristianDaniel1/silverhand-fullstack"
-                    target="_blank"
-                    rel="noopener"
-                    class="btn btn-ghost btn-small"
-                  >
-                    <svg class="icon" aria-hidden="true">
-                      <use href="#i-code" />
-                    </svg>
-                    Ver código
-                  </a>
-                </div>
-              </div>
-            </article>
-            <article class="project" data-kind="frontend">
-              <a href="https://sky-now.vercel.app" class="project-media" target="_blank" rel="noopener" aria-label="Abrir o site do SkyNow">
-                <img
-                  src="/src/assets/sky-now.webp"
+                  width="480"
+                  height="300"
                   loading="lazy"
-                  alt="SkyNow, app de clima e previsão do tempo"
-                  width="1280"
-                  height="800"
+                  decoding="async"
                 />
+                <span class="shot-hint" aria-hidden="true"
+                  >Ver site <svg class="icon"><use href="#i-external" /></svg
+                ></span>
               </a>
-              <div class="project-body">
-                <h3 class="project-title">SkyNow</h3>
-                <p class="project-desc">App de clima instalável (PWA), com previsão para 5 dias e modo offline.</p>
-                <ul class="chips chips-small">
-                  <li class="chip"><img src="/src/assets/icons/react-icon.svg" alt="" width="18" height="18" />React</li>
-                  <li class="chip"><img src="/src/assets/icons/ts-icon.svg" alt="" width="18" height="18" />TypeScript</li>
-                  <li class="chip"><img src="/src/assets/icons/tanstack-query-icon.svg" alt="" width="18" height="18" />TanStack Query</li>
-                </ul>
-                <div class="project-links">
-                  <a href="https://sky-now.vercel.app" target="_blank" rel="noopener" class="btn btn-primary btn-small">
-                    <svg class="icon" aria-hidden="true">
-                      <use href="#i-external" />
-                    </svg>
-                    Ver site
-                  </a>
-                  <a href="https://github.com/CristianDaniel1/sky-now" target="_blank" rel="noopener" class="btn btn-ghost btn-small">
-                    <svg class="icon" aria-hidden="true">
-                      <use href="#i-code" />
-                    </svg>
-                    Ver código
-                  </a>
+              <div class="card-body">
+                <p class="case-kind">Full-Stack</p>
+                <h4 class="card-title">SilverHand</h4>
+                <p class="card-desc">E-commerce de guitarras, do front-end ao banco de dados.</p>
+                <p class="card-stack">React · Node.js · PostgreSQL</p>
+                <div class="card-links">
+                  <a class="card-link" href="https://silverhand-store.vercel.app" target="_blank" rel="noopener"
+                    >Site<span class="visually-hidden"> do SilverHand</span
+                    ><svg class="icon" aria-hidden="true"><use href="#i-external" /></svg
+                  ></a>
+                  <a class="card-link" href="https://github.com/CristianDaniel1/silverhand-fullstack" target="_blank" rel="noopener"
+                    >Código<span class="visually-hidden"> do SilverHand</span
+                    ><svg class="icon" aria-hidden="true"><use href="#i-external" /></svg
+                  ></a>
                 </div>
               </div>
-            </article>
-            <article class="project" data-kind="frontend">
+            </li>
+            <li class="card">
               <a
-                href="https://github.com/CristianDaniel1/pura-armonia"
-                class="project-media"
+                class="shot-link"
+                href="https://sky-now.vercel.app"
                 target="_blank"
                 rel="noopener"
-                aria-label="Ver o código do Pura Armonía no GitHub"
+                tabindex="-1"
+                aria-label="Abrir o site do SkyNow"
               >
                 <img
-                  src="/src/assets/pura-armonia.webp"
+                  class="card-img"
+                  src="/src/assets/projects/thumbs/sky-now.webp"
+                  srcset="/src/assets/projects/thumbs/sky-now.webp 480w, /src/assets/sky-now.webp 1280w"
+                  sizes="(max-width: 560px) 90vw, (max-width: 1000px) 45vw, 270px"
+                  alt="SkyNow, app de clima e previsão do tempo"
+                  width="480"
+                  height="300"
                   loading="lazy"
-                  alt="Página inicial do site da banda Pura Armonía"
-                  width="1440"
-                  height="900"
+                  decoding="async"
                 />
+                <span class="shot-hint" aria-hidden="true"
+                  >Ver site <svg class="icon"><use href="#i-external" /></svg
+                ></span>
               </a>
-              <div class="project-body">
-                <h3 class="project-title">Pura Armonía</h3>
-                <p class="project-desc">Site bilíngue de uma banda de cumbia boliviana de São Paulo.</p>
-                <ul class="chips chips-small">
-                  <li class="chip"><img src="/src/assets/icons/angular-icon.svg" alt="" width="18" height="18" />Angular</li>
-                  <li class="chip"><img src="/src/assets/icons/tailwind-icon.svg" alt="" width="18" height="18" />Tailwind</li>
-                </ul>
-                <div class="project-links">
-                  <a
-                    href="https://github.com/CristianDaniel1/pura-armonia"
-                    target="_blank"
-                    rel="noopener"
-                    class="btn btn-primary btn-small"
-                  >
-                    <svg class="icon" aria-hidden="true">
-                      <use href="#i-code" />
-                    </svg>
-                    Ver código
-                  </a>
+              <div class="card-body">
+                <p class="case-kind">Front-End · PWA</p>
+                <h4 class="card-title">SkyNow</h4>
+                <p class="card-desc">App de clima instalável, com previsão para 5 dias e modo offline.</p>
+                <p class="card-stack">React · TypeScript · TanStack Query</p>
+                <div class="card-links">
+                  <a class="card-link" href="https://sky-now.vercel.app" target="_blank" rel="noopener"
+                    >Site<span class="visually-hidden"> do SkyNow</span><svg class="icon" aria-hidden="true"><use href="#i-external" /></svg
+                  ></a>
+                  <a class="card-link" href="https://github.com/CristianDaniel1/sky-now" target="_blank" rel="noopener"
+                    >Código<span class="visually-hidden"> do SkyNow</span
+                    ><svg class="icon" aria-hidden="true"><use href="#i-external" /></svg
+                  ></a>
                 </div>
               </div>
-            </article>
-            <article class="project" data-kind="frontend">
+            </li>
+            <li class="card">
               <a
-                href="https://roweam-clone.vercel.app"
-                class="project-media"
+                class="shot-link"
+                href="https://github.com/CristianDaniel1/pura-armonia"
                 target="_blank"
                 rel="noopener"
+                tabindex="-1"
+                aria-label="Ver o código do Pura Armonía"
+              >
+                <img
+                  class="card-img"
+                  src="/src/assets/projects/thumbs/pura-armonia.webp"
+                  srcset="/src/assets/projects/thumbs/pura-armonia.webp 480w, /src/assets/pura-armonia.webp 1440w"
+                  sizes="(max-width: 560px) 90vw, (max-width: 1000px) 45vw, 270px"
+                  alt="Página inicial do site da banda Pura Armonía"
+                  width="480"
+                  height="300"
+                  loading="lazy"
+                  decoding="async"
+                />
+                <span class="shot-hint" aria-hidden="true"
+                  >Ver código <svg class="icon"><use href="#i-external" /></svg
+                ></span>
+              </a>
+              <div class="card-body">
+                <p class="case-kind">Front-End</p>
+                <h4 class="card-title">Pura Armonía</h4>
+                <p class="card-desc">Site bilíngue de uma banda de cumbia boliviana de São Paulo.</p>
+                <p class="card-stack">Angular · Tailwind</p>
+                <div class="card-links">
+                  <a class="card-link" href="https://github.com/CristianDaniel1/pura-armonia" target="_blank" rel="noopener"
+                    >Código<span class="visually-hidden"> do Pura Armonía</span
+                    ><svg class="icon" aria-hidden="true"><use href="#i-external" /></svg
+                  ></a>
+                </div>
+              </div>
+            </li>
+            <li class="card">
+              <a
+                class="shot-link"
+                href="https://roweam-clone.vercel.app"
+                target="_blank"
+                rel="noopener"
+                tabindex="-1"
                 aria-label="Abrir o site do Roweam Clone"
               >
-                <img src="/src/assets/roweam-clone.webp" loading="lazy" alt="Site de móveis vintage" width="520" height="400" />
+                <img
+                  class="card-img"
+                  src="/src/assets/projects/thumbs/roweam-loja.webp"
+                  srcset="/src/assets/projects/thumbs/roweam-loja.webp 480w, /src/assets/projects/roweam-loja.webp 1280w"
+                  sizes="(max-width: 560px) 90vw, (max-width: 1000px) 45vw, 270px"
+                  alt="Roweam Clone, loja de móveis vintage"
+                  width="480"
+                  height="300"
+                  loading="lazy"
+                  decoding="async"
+                />
+                <span class="shot-hint" aria-hidden="true"
+                  >Ver site <svg class="icon"><use href="#i-external" /></svg
+                ></span>
               </a>
-              <div class="project-body">
-                <h3 class="project-title">Roweam Clone</h3>
-                <p class="project-desc">Clone de uma loja de móveis vintage, com animações.</p>
-                <ul class="chips chips-small">
-                  <li class="chip"><img src="/src/assets/icons/react-icon.svg" alt="" width="18" height="18" />React</li>
-                  <li class="chip"><img src="/src/assets/icons/framer-motion-icon.png" alt="" width="18" height="18" />Framer Motion</li>
-                </ul>
-                <div class="project-links">
-                  <a href="https://roweam-clone.vercel.app" target="_blank" rel="noopener" class="btn btn-primary btn-small">
-                    <svg class="icon" aria-hidden="true">
-                      <use href="#i-external" />
-                    </svg>
-                    Ver site
-                  </a>
-                  <a href="https://github.com/CristianDaniel1/roweam-clone" target="_blank" rel="noopener" class="btn btn-ghost btn-small">
-                    <svg class="icon" aria-hidden="true">
-                      <use href="#i-code" />
-                    </svg>
-                    Ver código
-                  </a>
+              <div class="card-body">
+                <p class="case-kind">Front-End</p>
+                <h4 class="card-title">Roweam Clone</h4>
+                <p class="card-desc">Clone de uma loja de móveis vintage, com animações.</p>
+                <p class="card-stack">React · Framer Motion</p>
+                <div class="card-links">
+                  <a class="card-link" href="https://roweam-clone.vercel.app" target="_blank" rel="noopener"
+                    >Site<span class="visually-hidden"> do Roweam Clone</span
+                    ><svg class="icon" aria-hidden="true"><use href="#i-external" /></svg
+                  ></a>
+                  <a class="card-link" href="https://github.com/CristianDaniel1/roweam-clone" target="_blank" rel="noopener"
+                    >Código<span class="visually-hidden"> do Roweam Clone</span
+                    ><svg class="icon" aria-hidden="true"><use href="#i-external" /></svg
+                  ></a>
                 </div>
               </div>
-            </article>
+            </li>
+          </ul>
+        </div>
+      </section>
+      <section class="section section-muted" id="tecnologias" aria-labelledby="tecnologias-title">
+        <div class="container">
+          <div class="section-head reveal">
+            <p class="eyebrow">Tecnologias</p>
+            <h2 class="section-title" id="tecnologias-title">Ferramentas que uso</h2>
           </div>
+          <dl class="stack">
+            <div class="stack-row reveal">
+              <dt class="stack-label">Front-End</dt>
+              <dd>
+                <ul class="logos">
+                  <li class="logo-chip"><img src="/src/assets/icons/angular-icon.svg" alt="" width="18" height="18" />Angular</li>
+                  <li class="logo-chip"><img src="/src/assets/icons/react-icon.svg" alt="" width="18" height="18" />React</li>
+                  <li class="logo-chip"><img src="/src/assets/icons/ts-icon.svg" alt="" width="18" height="18" />TypeScript</li>
+                  <li class="logo-chip"><img src="/src/assets/icons/js-icon.svg" alt="" width="18" height="18" />JavaScript</li>
+                  <li class="logo-chip"><img src="/src/assets/icons/tailwind-icon.svg" alt="" width="18" height="18" />Tailwind</li>
+                  <li class="logo-chip">
+                    <img src="/src/assets/icons/tanstack-query-icon.svg" alt="" width="18" height="18" />TanStack Query
+                  </li>
+                </ul>
+              </dd>
+            </div>
+            <div class="stack-row reveal">
+              <dt class="stack-label">Back-End</dt>
+              <dd>
+                <ul class="logos">
+                  <li class="logo-chip"><img src="/src/assets/icons/node-icon.svg" alt="" width="18" height="18" />Node.js</li>
+                  <li class="logo-chip"><img src="/src/assets/icons/nestjs.svg" alt="" width="18" height="18" />NestJS</li>
+                  <li class="logo-chip">
+                    <svg class="icon" aria-hidden="true"><use href="#i-express" /></svg>Express
+                  </li>
+                  <li class="logo-chip"><img src="/src/assets/icons/spring-icon.svg" alt="" width="18" height="18" />Spring Boot</li>
+                  <li class="logo-chip">
+                    <svg class="icon" aria-hidden="true"><use href="#i-socketio" /></svg>Socket.IO
+                  </li>
+                </ul>
+              </dd>
+            </div>
+            <div class="stack-row reveal">
+              <dt class="stack-label">Dados</dt>
+              <dd>
+                <ul class="logos">
+                  <li class="logo-chip"><img src="/src/assets/icons/PostgresSQL-icon.svg" alt="" width="18" height="18" />PostgreSQL</li>
+                  <li class="logo-chip"><img src="/src/assets/icons/mongodb-icon-dark.svg" alt="" width="18" height="18" />MongoDB</li>
+                </ul>
+              </dd>
+            </div>
+            <div class="stack-row reveal">
+              <dt class="stack-label">Testes</dt>
+              <dd>
+                <ul class="logos">
+                  <li class="logo-chip"><img src="/src/assets/icons/playwright.svg" alt="" width="18" height="18" />Playwright</li>
+                  <li class="logo-chip">Vitest</li>
+                  <li class="logo-chip"><img src="/src/assets/icons/jest.svg" alt="" width="18" height="18" />Jest</li>
+                  <li class="logo-chip">Karma · Jasmine</li>
+                </ul>
+              </dd>
+            </div>
+            <div class="stack-row reveal">
+              <dt class="stack-label">Ferramentas</dt>
+              <dd>
+                <ul class="logos">
+                  <li class="logo-chip"><img src="/src/assets/icons/docker.svg" alt="" width="18" height="18" />Docker</li>
+                  <li class="logo-chip"><img src="/src/assets/icons/git-icon.svg" alt="" width="18" height="18" />Git</li>
+                  <li class="logo-chip"><img src="/src/assets/icons/gitlab-icon.svg" alt="" width="18" height="18" />GitLab</li>
+                  <li class="logo-chip">
+                    <svg class="icon" aria-hidden="true"><use href="#i-github" /></svg>GitHub Actions
+                  </li>
+                </ul>
+              </dd>
+            </div>
+          </dl>
         </div>
       </section>
 
-      <!-- ============================ CONTATO ========================= -->
-      <section class="section contact" id="contato">
-        <div class="container">
-          <div class="section-head">
-            <h2 class="section-title">Vamos trabalhar juntos?</h2>
-            <p class="section-lead">Envie um e-mail ou uma mensagem, estou à disposição.</p>
+      <!-- =========================== CONTATO =========================== -->
+      <section class="section" id="contato" aria-labelledby="contato-title">
+        <div class="container contact-split">
+          <div class="reveal">
+            <p class="eyebrow">Contato</p>
+            <h2 class="section-title" id="contato-title">Vamos conversar?</h2>
+            <p class="section-lead">Tem uma vaga ou um projeto em mente? Escolha o canal que preferir.</p>
           </div>
-          <ul class="contact-list">
-            <li>
-              <a href="mailto:cristiandaniel.1050@gmail.com" class="btn btn-primary"
-                ><svg class="icon" aria-hidden="true">
-                  <use href="#i-mail" /></svg
-                >Enviar e-mail</a
-              >
-            </li>
-            <li>
-              <button type="button" class="btn btn-ghost" id="copy-email" data-email="cristiandaniel.1050@gmail.com" aria-live="polite">
-                Copiar e-mail
+          <ul class="contact-rows reveal">
+            <li class="contact-row">
+              <a class="contact-link contact-link-email" href="mailto:cristiandaniel.1050@gmail.com">
+                <span class="contact-icon"
+                  ><svg class="icon" aria-hidden="true"><use href="#i-mail" /></svg
+                ></span>
+                <span class="contact-text"><span class="contact-label">E-mail</span>cristiandaniel.1050@gmail.com</span>
+                <svg class="icon contact-arrow" aria-hidden="true"><use href="#i-arrow-right" /></svg>
+              </a>
+              <button type="button" class="contact-copy" id="copy-email" data-email="cristiandaniel.1050@gmail.com">
+                <svg class="icon contact-copy-icon" aria-hidden="true"><use href="#i-copy" /></svg>
+                <svg class="icon contact-copy-done" aria-hidden="true"><use href="#i-check" /></svg>
+                <span class="contact-copy-label">Copiar e-mail</span>
               </button>
+              <span class="visually-hidden" id="copy-status" role="status"></span>
             </li>
-            <li>
-              <a href="https://www.linkedin.com/in/cristiandaniel1/" target="_blank" rel="noopener" class="btn btn-ghost"
-                ><svg class="icon" aria-hidden="true">
-                  <use href="#i-linkedin" /></svg
-                >LinkedIn</a
-              >
+            <li class="contact-row">
+              <a class="contact-link" href="https://www.linkedin.com/in/cristiandaniel1/" target="_blank" rel="noopener">
+                <span class="contact-icon"
+                  ><svg class="icon" aria-hidden="true"><use href="#i-linkedin" /></svg
+                ></span>
+                <span class="contact-text"><span class="contact-label">LinkedIn</span>in/cristiandaniel1</span>
+                <svg class="icon contact-arrow" aria-hidden="true"><use href="#i-external" /></svg>
+              </a>
             </li>
-            <li>
-              <a href="https://github.com/CristianDaniel1" target="_blank" rel="noopener" class="btn btn-ghost"
-                ><svg class="icon" aria-hidden="true">
-                  <use href="#i-github" /></svg
-                >GitHub</a
-              >
+            <li class="contact-row">
+              <a class="contact-link" href="https://github.com/CristianDaniel1" target="_blank" rel="noopener">
+                <span class="contact-icon"
+                  ><svg class="icon" aria-hidden="true"><use href="#i-github" /></svg
+                ></span>
+                <span class="contact-text"><span class="contact-label">GitHub</span>CristianDaniel1</span>
+                <svg class="icon contact-arrow" aria-hidden="true"><use href="#i-external" /></svg>
+              </a>
             </li>
           </ul>
-          <!-- Currículo
-          <a href="public/curriculo.pdf" class="btn btn-ghost" download>Baixar currículo</a>
-          -->
         </div>
       </section>
     </main>
 
     <footer class="footer">
-      <div class="container footer-container">
-        <p class="footer-madeby">
-          <span id="ano">2026</span>. Portfólio desenvolvido por
-          <a href="https://github.com/CristianDaniel1" target="_blank" rel="noopener" class="footer-link">Cristian Daniel</a>
-        </p>
-        <a href="#inicio" class="footer-top">
+      <div class="container footer-inner">
+        <p><span id="ano">2026</span> · Portfólio desenvolvido por Cristian Daniel</p>
+        <a href="#inicio" class="footer-link">
           Voltar ao topo
           <svg class="icon" aria-hidden="true"><use href="#i-arrow-up" /></svg>
         </a>
